@@ -1,0 +1,892 @@
+{
+  "packs": [
+    {
+      "id": "kokoro-en-us",
+      "version": 2,
+      "platform": "android",
+      "files": [
+        {
+          "name": "lexicon.json",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-en-us.2.lexicon.json"
+        },
+        {
+          "name": "phonemizer_en_us.pte",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-en-us.2.phonemizer_en_us.pte"
+        },
+        {
+          "name": "tags.json",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-en-us.2.tags.json"
+        },
+        {
+          "name": "af_heart.bin",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-en-us.2.af_heart.bin"
+        },
+        {
+          "name": "af_bella.bin",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-en-us.2.af_bella.bin"
+        },
+        {
+          "name": "am_michael.bin",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-en-us.2.am_michael.bin"
+        },
+        {
+          "name": "LICENSE",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-en-us.2.LICENSE"
+        },
+        {
+          "name": "LICENSE-Phonemis",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-en-us.2.LICENSE-Phonemis"
+        },
+        {
+          "name": "NOTICE",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-en-us.2.NOTICE"
+        }
+      ]
+    },
+    {
+      "id": "kokoro-en-us",
+      "version": 2,
+      "platform": "ios",
+      "files": [
+        {
+          "name": "lexicon.json",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-en-us.2.lexicon.json"
+        },
+        {
+          "name": "phonemizer_en_us.pte",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-en-us.2.phonemizer_en_us.pte"
+        },
+        {
+          "name": "tags.json",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-en-us.2.tags.json"
+        },
+        {
+          "name": "af_heart.bin",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-en-us.2.af_heart.bin"
+        },
+        {
+          "name": "af_bella.bin",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-en-us.2.af_bella.bin"
+        },
+        {
+          "name": "am_michael.bin",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-en-us.2.am_michael.bin"
+        },
+        {
+          "name": "LICENSE",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-en-us.2.LICENSE"
+        },
+        {
+          "name": "LICENSE-Phonemis",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-en-us.2.LICENSE-Phonemis"
+        },
+        {
+          "name": "NOTICE",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-en-us.2.NOTICE"
+        }
+      ]
+    },
+    {
+      "id": "kokoro-en-gb",
+      "version": 2,
+      "platform": "android",
+      "files": [
+        {
+          "name": "lexicon.json",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-en-gb.2.lexicon.json"
+        },
+        {
+          "name": "phonemizer_en_gb.pte",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-en-gb.2.phonemizer_en_gb.pte"
+        },
+        {
+          "name": "tags.json",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-en-gb.2.tags.json"
+        },
+        {
+          "name": "bf_emma.bin",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-en-gb.2.bf_emma.bin"
+        },
+        {
+          "name": "bm_daniel.bin",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-en-gb.2.bm_daniel.bin"
+        },
+        {
+          "name": "LICENSE",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-en-gb.2.LICENSE"
+        },
+        {
+          "name": "LICENSE-Phonemis",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-en-gb.2.LICENSE-Phonemis"
+        },
+        {
+          "name": "NOTICE",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-en-gb.2.NOTICE"
+        }
+      ]
+    },
+    {
+      "id": "kokoro-en-gb",
+      "version": 2,
+      "platform": "ios",
+      "files": [
+        {
+          "name": "lexicon.json",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-en-gb.2.lexicon.json"
+        },
+        {
+          "name": "phonemizer_en_gb.pte",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-en-gb.2.phonemizer_en_gb.pte"
+        },
+        {
+          "name": "tags.json",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-en-gb.2.tags.json"
+        },
+        {
+          "name": "bf_emma.bin",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-en-gb.2.bf_emma.bin"
+        },
+        {
+          "name": "bm_daniel.bin",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-en-gb.2.bm_daniel.bin"
+        },
+        {
+          "name": "LICENSE",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-en-gb.2.LICENSE"
+        },
+        {
+          "name": "LICENSE-Phonemis",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-en-gb.2.LICENSE-Phonemis"
+        },
+        {
+          "name": "NOTICE",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-en-gb.2.NOTICE"
+        }
+      ]
+    },
+    {
+      "id": "kokoro-es",
+      "version": 2,
+      "platform": "android",
+      "files": [
+        {
+          "name": "lexicon.json",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-es.2.lexicon.json"
+        },
+        {
+          "name": "phonemizer_es.pte",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-es.2.phonemizer_es.pte"
+        },
+        {
+          "name": "ef_dora.bin",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-es.2.ef_dora.bin"
+        },
+        {
+          "name": "em_alex.bin",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-es.2.em_alex.bin"
+        },
+        {
+          "name": "LICENSE",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-es.2.LICENSE"
+        },
+        {
+          "name": "LICENSE-Phonemis",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-es.2.LICENSE-Phonemis"
+        },
+        {
+          "name": "NOTICE",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-es.2.NOTICE"
+        }
+      ]
+    },
+    {
+      "id": "kokoro-es",
+      "version": 2,
+      "platform": "ios",
+      "files": [
+        {
+          "name": "lexicon.json",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-es.2.lexicon.json"
+        },
+        {
+          "name": "phonemizer_es.pte",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-es.2.phonemizer_es.pte"
+        },
+        {
+          "name": "ef_dora.bin",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-es.2.ef_dora.bin"
+        },
+        {
+          "name": "em_alex.bin",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-es.2.em_alex.bin"
+        },
+        {
+          "name": "LICENSE",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-es.2.LICENSE"
+        },
+        {
+          "name": "LICENSE-Phonemis",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-es.2.LICENSE-Phonemis"
+        },
+        {
+          "name": "NOTICE",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-es.2.NOTICE"
+        }
+      ]
+    },
+    {
+      "id": "kokoro-fr",
+      "version": 2,
+      "platform": "android",
+      "files": [
+        {
+          "name": "lexicon.json",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-fr.2.lexicon.json"
+        },
+        {
+          "name": "phonemizer_fr.pte",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-fr.2.phonemizer_fr.pte"
+        },
+        {
+          "name": "ff_siwis.bin",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-fr.2.ff_siwis.bin"
+        },
+        {
+          "name": "LICENSE",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-fr.2.LICENSE"
+        },
+        {
+          "name": "LICENSE-Phonemis",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-fr.2.LICENSE-Phonemis"
+        },
+        {
+          "name": "NOTICE",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-fr.2.NOTICE"
+        }
+      ]
+    },
+    {
+      "id": "kokoro-fr",
+      "version": 2,
+      "platform": "ios",
+      "files": [
+        {
+          "name": "lexicon.json",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-fr.2.lexicon.json"
+        },
+        {
+          "name": "phonemizer_fr.pte",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-fr.2.phonemizer_fr.pte"
+        },
+        {
+          "name": "ff_siwis.bin",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-fr.2.ff_siwis.bin"
+        },
+        {
+          "name": "LICENSE",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-fr.2.LICENSE"
+        },
+        {
+          "name": "LICENSE-Phonemis",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-fr.2.LICENSE-Phonemis"
+        },
+        {
+          "name": "NOTICE",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-fr.2.NOTICE"
+        }
+      ]
+    },
+    {
+      "id": "kokoro-it",
+      "version": 2,
+      "platform": "android",
+      "files": [
+        {
+          "name": "lexicon.json",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-it.2.lexicon.json"
+        },
+        {
+          "name": "phonemizer_it.pte",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-it.2.phonemizer_it.pte"
+        },
+        {
+          "name": "if_sara.bin",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-it.2.if_sara.bin"
+        },
+        {
+          "name": "im_nicola.bin",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-it.2.im_nicola.bin"
+        },
+        {
+          "name": "LICENSE",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-it.2.LICENSE"
+        },
+        {
+          "name": "LICENSE-Phonemis",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-it.2.LICENSE-Phonemis"
+        },
+        {
+          "name": "NOTICE",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-it.2.NOTICE"
+        }
+      ]
+    },
+    {
+      "id": "kokoro-it",
+      "version": 2,
+      "platform": "ios",
+      "files": [
+        {
+          "name": "lexicon.json",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-it.2.lexicon.json"
+        },
+        {
+          "name": "phonemizer_it.pte",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-it.2.phonemizer_it.pte"
+        },
+        {
+          "name": "if_sara.bin",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-it.2.if_sara.bin"
+        },
+        {
+          "name": "im_nicola.bin",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-it.2.im_nicola.bin"
+        },
+        {
+          "name": "LICENSE",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-it.2.LICENSE"
+        },
+        {
+          "name": "LICENSE-Phonemis",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-it.2.LICENSE-Phonemis"
+        },
+        {
+          "name": "NOTICE",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-it.2.NOTICE"
+        }
+      ]
+    },
+    {
+      "id": "kokoro-pt-br",
+      "version": 2,
+      "platform": "android",
+      "files": [
+        {
+          "name": "phonemizer_pt.pte",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-pt-br.2.phonemizer_pt.pte"
+        },
+        {
+          "name": "pf_dora.bin",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-pt-br.2.pf_dora.bin"
+        },
+        {
+          "name": "pm_santa.bin",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-pt-br.2.pm_santa.bin"
+        },
+        {
+          "name": "LICENSE",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-pt-br.2.LICENSE"
+        },
+        {
+          "name": "LICENSE-Phonemis",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-pt-br.2.LICENSE-Phonemis"
+        },
+        {
+          "name": "NOTICE",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-pt-br.2.NOTICE"
+        }
+      ]
+    },
+    {
+      "id": "kokoro-pt-br",
+      "version": 2,
+      "platform": "ios",
+      "files": [
+        {
+          "name": "phonemizer_pt.pte",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-pt-br.2.phonemizer_pt.pte"
+        },
+        {
+          "name": "pf_dora.bin",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-pt-br.2.pf_dora.bin"
+        },
+        {
+          "name": "pm_santa.bin",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-pt-br.2.pm_santa.bin"
+        },
+        {
+          "name": "LICENSE",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-pt-br.2.LICENSE"
+        },
+        {
+          "name": "LICENSE-Phonemis",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-pt-br.2.LICENSE-Phonemis"
+        },
+        {
+          "name": "NOTICE",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-pt-br.2.NOTICE"
+        }
+      ]
+    },
+    {
+      "id": "kokoro-zh",
+      "version": 2,
+      "platform": "android",
+      "files": [
+        {
+          "name": "lexicon.json",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-zh.2.lexicon.json"
+        },
+        {
+          "name": "segmenter.json",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-zh.2.segmenter.json"
+        },
+        {
+          "name": "zf_xiaobei.bin",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-zh.2.zf_xiaobei.bin"
+        },
+        {
+          "name": "zf_xiaoyi.bin",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-zh.2.zf_xiaoyi.bin"
+        },
+        {
+          "name": "zm_yunjian.bin",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-zh.2.zm_yunjian.bin"
+        },
+        {
+          "name": "zm_yunxi.bin",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-zh.2.zm_yunxi.bin"
+        },
+        {
+          "name": "zm_yunxia.bin",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-zh.2.zm_yunxia.bin"
+        },
+        {
+          "name": "zm_yunyang.bin",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-zh.2.zm_yunyang.bin"
+        },
+        {
+          "name": "LICENSE",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-zh.2.LICENSE"
+        },
+        {
+          "name": "LICENSE-Phonemis",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-zh.2.LICENSE-Phonemis"
+        },
+        {
+          "name": "LICENSE-jieba",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-zh.2.LICENSE-jieba"
+        },
+        {
+          "name": "LICENSE-pypinyin",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-zh.2.LICENSE-pypinyin"
+        },
+        {
+          "name": "NOTICE",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-zh.2.NOTICE"
+        }
+      ]
+    },
+    {
+      "id": "kokoro-zh",
+      "version": 2,
+      "platform": "ios",
+      "files": [
+        {
+          "name": "lexicon.json",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-zh.2.lexicon.json"
+        },
+        {
+          "name": "segmenter.json",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-zh.2.segmenter.json"
+        },
+        {
+          "name": "zf_xiaobei.bin",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-zh.2.zf_xiaobei.bin"
+        },
+        {
+          "name": "zf_xiaoyi.bin",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-zh.2.zf_xiaoyi.bin"
+        },
+        {
+          "name": "zm_yunjian.bin",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-zh.2.zm_yunjian.bin"
+        },
+        {
+          "name": "zm_yunxi.bin",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-zh.2.zm_yunxi.bin"
+        },
+        {
+          "name": "zm_yunxia.bin",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-zh.2.zm_yunxia.bin"
+        },
+        {
+          "name": "zm_yunyang.bin",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-zh.2.zm_yunyang.bin"
+        },
+        {
+          "name": "LICENSE",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-zh.2.LICENSE"
+        },
+        {
+          "name": "LICENSE-Phonemis",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-zh.2.LICENSE-Phonemis"
+        },
+        {
+          "name": "LICENSE-jieba",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-zh.2.LICENSE-jieba"
+        },
+        {
+          "name": "LICENSE-pypinyin",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-zh.2.LICENSE-pypinyin"
+        },
+        {
+          "name": "NOTICE",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-zh.2.NOTICE"
+        }
+      ]
+    },
+    {
+      "id": "kokoro-de-coreml",
+      "version": 2,
+      "platform": "ios",
+      "files": [
+        {
+          "name": "duration_predictor.pte",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-de-coreml.2.duration_predictor.pte"
+        },
+        {
+          "name": "synthesizer.pte",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-de-coreml.2.synthesizer.pte"
+        },
+        {
+          "name": "phonemizer_de.pte",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-de-coreml.2.phonemizer_de.pte"
+        },
+        {
+          "name": "df_anna.bin",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-de-coreml.2.df_anna.bin"
+        },
+        {
+          "name": "LICENSE",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-de-coreml.2.LICENSE"
+        },
+        {
+          "name": "LICENSE-Phonemis",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-de-coreml.2.LICENSE-Phonemis"
+        },
+        {
+          "name": "NOTICE",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-de-coreml.2.NOTICE"
+        }
+      ]
+    },
+    {
+      "id": "kokoro-de-int8",
+      "version": 2,
+      "platform": "android",
+      "files": [
+        {
+          "name": "duration_predictor.pte",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-de-int8.2.duration_predictor.pte"
+        },
+        {
+          "name": "synthesizer.pte",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-de-int8.2.synthesizer.pte"
+        },
+        {
+          "name": "phonemizer_de.pte",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-de-int8.2.phonemizer_de.pte"
+        },
+        {
+          "name": "df_anna.bin",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-de-int8.2.df_anna.bin"
+        },
+        {
+          "name": "LICENSE",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-de-int8.2.LICENSE"
+        },
+        {
+          "name": "LICENSE-Phonemis",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-de-int8.2.LICENSE-Phonemis"
+        },
+        {
+          "name": "NOTICE",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-de-int8.2.NOTICE"
+        }
+      ]
+    },
+    {
+      "id": "kokoro-pl-coreml",
+      "version": 2,
+      "platform": "ios",
+      "files": [
+        {
+          "name": "duration_predictor.pte",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-pl-coreml.2.duration_predictor.pte"
+        },
+        {
+          "name": "synthesizer.pte",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-pl-coreml.2.synthesizer.pte"
+        },
+        {
+          "name": "phonemizer_pl.pte",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-pl-coreml.2.phonemizer_pl.pte"
+        },
+        {
+          "name": "pm_mateusz.bin",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-pl-coreml.2.pm_mateusz.bin"
+        },
+        {
+          "name": "LICENSE",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-pl-coreml.2.LICENSE"
+        },
+        {
+          "name": "LICENSE-Phonemis",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-pl-coreml.2.LICENSE-Phonemis"
+        },
+        {
+          "name": "NOTICE",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-pl-coreml.2.NOTICE"
+        }
+      ]
+    },
+    {
+      "id": "kokoro-pl-int8",
+      "version": 2,
+      "platform": "android",
+      "files": [
+        {
+          "name": "duration_predictor.pte",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-pl-int8.2.duration_predictor.pte"
+        },
+        {
+          "name": "synthesizer.pte",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-pl-int8.2.synthesizer.pte"
+        },
+        {
+          "name": "phonemizer_pl.pte",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-pl-int8.2.phonemizer_pl.pte"
+        },
+        {
+          "name": "pm_mateusz.bin",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-pl-int8.2.pm_mateusz.bin"
+        },
+        {
+          "name": "LICENSE",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-pl-int8.2.LICENSE"
+        },
+        {
+          "name": "LICENSE-Phonemis",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-pl-int8.2.LICENSE-Phonemis"
+        },
+        {
+          "name": "NOTICE",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-pl-int8.2.NOTICE"
+        }
+      ]
+    },
+    {
+      "id": "kokoro-model-coreml",
+      "version": 2,
+      "platform": "ios",
+      "files": [
+        {
+          "name": "duration_predictor.pte",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-model-coreml.2.duration_predictor.pte"
+        },
+        {
+          "name": "synthesizer.pte",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-model-coreml.2.synthesizer.pte"
+        },
+        {
+          "name": "LICENSE",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-model-coreml.2.LICENSE"
+        },
+        {
+          "name": "NOTICE",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-model-coreml.2.NOTICE"
+        }
+      ]
+    },
+    {
+      "id": "kokoro-model-int8",
+      "version": 2,
+      "platform": "android",
+      "files": [
+        {
+          "name": "duration_predictor.pte",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-model-int8.2.duration_predictor.pte"
+        },
+        {
+          "name": "synthesizer.pte",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-model-int8.2.synthesizer.pte"
+        },
+        {
+          "name": "LICENSE",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-model-int8.2.LICENSE"
+        },
+        {
+          "name": "NOTICE",
+          "url": "https://github.com/readaat/voices/releases/download/v3/kokoro-model-int8.2.NOTICE"
+        }
+      ]
+    },
+    {
+      "id": "vieneu-vi-fp16",
+      "version": 4,
+      "platform": "android",
+      "files": [
+        {
+          "name": "vieneu_lm.pte",
+          "url": "https://github.com/readaat/voices/releases/download/v3/vieneu-vi-fp16.4.vieneu_lm.pte"
+        },
+        {
+          "name": "moss_decoder_cpu_fp16.pte",
+          "url": "https://github.com/readaat/voices/releases/download/v3/vieneu-vi-fp16.4.moss_decoder_cpu_fp16.pte"
+        },
+        {
+          "name": "vieneu_config.json",
+          "url": "https://github.com/readaat/voices/releases/download/v3/vieneu-vi-fp16.4.vieneu_config.json"
+        },
+        {
+          "name": "vieneu_voices.json",
+          "url": "https://github.com/readaat/voices/releases/download/v3/vieneu-vi-fp16.4.vieneu_voices.json"
+        },
+        {
+          "name": "vieneu_tokenizer.json",
+          "url": "https://github.com/readaat/voices/releases/download/v3/vieneu-vi-fp16.4.vieneu_tokenizer.json"
+        },
+        {
+          "name": "sea_g2p.bin",
+          "url": "https://github.com/readaat/voices/releases/download/v3/vieneu-vi-fp16.4.sea_g2p.bin"
+        },
+        {
+          "name": "LICENSE",
+          "url": "https://github.com/readaat/voices/releases/download/v3/vieneu-vi-fp16.4.LICENSE"
+        },
+        {
+          "name": "NOTICE",
+          "url": "https://github.com/readaat/voices/releases/download/v3/vieneu-vi-fp16.4.NOTICE"
+        }
+      ]
+    },
+    {
+      "id": "vieneu-vi-fp16",
+      "version": 4,
+      "platform": "ios",
+      "files": [
+        {
+          "name": "vieneu_lm.pte",
+          "url": "https://github.com/readaat/voices/releases/download/v3/vieneu-vi-fp16.4.vieneu_lm.pte"
+        },
+        {
+          "name": "moss_decoder_coreml_fp16.pte",
+          "url": "https://github.com/readaat/voices/releases/download/v3/vieneu-vi-fp16.4.moss_decoder_coreml_fp16.pte"
+        },
+        {
+          "name": "vieneu_config.json",
+          "url": "https://github.com/readaat/voices/releases/download/v3/vieneu-vi-fp16.4.vieneu_config.json"
+        },
+        {
+          "name": "vieneu_voices.json",
+          "url": "https://github.com/readaat/voices/releases/download/v3/vieneu-vi-fp16.4.vieneu_voices.json"
+        },
+        {
+          "name": "vieneu_tokenizer.json",
+          "url": "https://github.com/readaat/voices/releases/download/v3/vieneu-vi-fp16.4.vieneu_tokenizer.json"
+        },
+        {
+          "name": "sea_g2p.bin",
+          "url": "https://github.com/readaat/voices/releases/download/v3/vieneu-vi-fp16.4.sea_g2p.bin"
+        },
+        {
+          "name": "LICENSE",
+          "url": "https://github.com/readaat/voices/releases/download/v3/vieneu-vi-fp16.4.LICENSE"
+        },
+        {
+          "name": "NOTICE",
+          "url": "https://github.com/readaat/voices/releases/download/v3/vieneu-vi-fp16.4.NOTICE"
+        }
+      ]
+    },
+    {
+      "id": "vieneu-vi-int8",
+      "version": 4,
+      "platform": "android",
+      "files": [
+        {
+          "name": "vieneu_lm.pte",
+          "url": "https://github.com/readaat/voices/releases/download/v3/vieneu-vi-int8.4.vieneu_lm.pte"
+        },
+        {
+          "name": "moss_decoder_cpu_fp16.pte",
+          "url": "https://github.com/readaat/voices/releases/download/v3/vieneu-vi-int8.4.moss_decoder_cpu_fp16.pte"
+        },
+        {
+          "name": "vieneu_config.json",
+          "url": "https://github.com/readaat/voices/releases/download/v3/vieneu-vi-int8.4.vieneu_config.json"
+        },
+        {
+          "name": "vieneu_voices.json",
+          "url": "https://github.com/readaat/voices/releases/download/v3/vieneu-vi-int8.4.vieneu_voices.json"
+        },
+        {
+          "name": "vieneu_tokenizer.json",
+          "url": "https://github.com/readaat/voices/releases/download/v3/vieneu-vi-int8.4.vieneu_tokenizer.json"
+        },
+        {
+          "name": "sea_g2p.bin",
+          "url": "https://github.com/readaat/voices/releases/download/v3/vieneu-vi-int8.4.sea_g2p.bin"
+        },
+        {
+          "name": "LICENSE",
+          "url": "https://github.com/readaat/voices/releases/download/v3/vieneu-vi-int8.4.LICENSE"
+        },
+        {
+          "name": "NOTICE",
+          "url": "https://github.com/readaat/voices/releases/download/v3/vieneu-vi-int8.4.NOTICE"
+        }
+      ]
+    },
+    {
+      "id": "vieneu-vi-int8",
+      "version": 4,
+      "platform": "ios",
+      "files": [
+        {
+          "name": "vieneu_lm.pte",
+          "url": "https://github.com/readaat/voices/releases/download/v3/vieneu-vi-int8.4.vieneu_lm.pte"
+        },
+        {
+          "name": "moss_decoder_coreml_fp16.pte",
+          "url": "https://github.com/readaat/voices/releases/download/v3/vieneu-vi-int8.4.moss_decoder_coreml_fp16.pte"
+        },
+        {
+          "name": "vieneu_config.json",
+          "url": "https://github.com/readaat/voices/releases/download/v3/vieneu-vi-int8.4.vieneu_config.json"
+        },
+        {
+          "name": "vieneu_voices.json",
+          "url": "https://github.com/readaat/voices/releases/download/v3/vieneu-vi-int8.4.vieneu_voices.json"
+        },
+        {
+          "name": "vieneu_tokenizer.json",
+          "url": "https://github.com/readaat/voices/releases/download/v3/vieneu-vi-int8.4.vieneu_tokenizer.json"
+        },
+        {
+          "name": "sea_g2p.bin",
+          "url": "https://github.com/readaat/voices/releases/download/v3/vieneu-vi-int8.4.sea_g2p.bin"
+        },
+        {
+          "name": "LICENSE",
+          "url": "https://github.com/readaat/voices/releases/download/v3/vieneu-vi-int8.4.LICENSE"
+        },
+        {
+          "name": "NOTICE",
+          "url": "https://github.com/readaat/voices/releases/download/v3/vieneu-vi-int8.4.NOTICE"
+        }
+      ]
+    }
+  ]
+}
